@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+matplotlib
+pdfplumber
+reportlab
+scikit-learn
+statsmodels
